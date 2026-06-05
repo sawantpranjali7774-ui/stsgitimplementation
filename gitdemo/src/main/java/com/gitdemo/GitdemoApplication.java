@@ -7,7 +7,11 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class GitdemoApplication {
 
 	public static void main(String[] args) {
+		///git commit to dev branch
 		SpringApplication.run(GitdemoApplication.class, args);
+	}
+	public void grtdata() {
+	
 	}
 
 }
